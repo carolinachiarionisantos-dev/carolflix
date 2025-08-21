@@ -1,0 +1,62 @@
+body {
+    color: black;
+    background: blueviolet;
+    margin: 0px;
+    font-family: "Merriweather", sans-serif;
+    margin-bottom: 90px;
+}
+
+header {
+    border-bottom: solid 3px rgb(72, 2, 165, 1);
+   padding: 20px; 
+   font-size: 27px;
+   color: rgb(72, 2, 165, 1)
+}
+
+.chamada {
+   background: rgb(153,77,153,1);
+   padding-bottom: 80px;
+   padding-top: 80px;
+   display: flex;
+   justify-content: center;
+}
+
+.chamada-texto {
+   margin-right: 5%;
+}
+
+h1 {
+   font-size: 42px;
+}
+
+p {
+   font-size: 21px;
+}
+img {
+   height: 200px;
+}
+.categoria-videos {
+   display: flex;
+   overflow-x: auto;
+   gap: 10px;
+}
+
+.categoria {
+   padding-left: 20px;
+   padding-right: 20px;
+   margin-top: 50px;
+}
+
+.categoria-videos img {
+   opacity: 0.5;
+
+}
+
+.categoria-videos img:hover {
+   opacity: 1.0;
+   border: 1px solid pink;
+}
+
+.categoria h2 {
+   color: rgb(72, 2, 165, 1);
+}
